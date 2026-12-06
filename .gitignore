@@ -1,0 +1,26 @@
+# Keil 编译生成文件
+**/*.o
+**/*.d
+**/*.crf
+**/*.axf
+**/*.hex
+**/*.map
+**/*.lst
+**/*.lnp
+**/*.dep
+
+# Keil 临时目录
+**/Objects/
+**/Listings/
+
+# Keil build reports and personal window layouts
+**/*.build_log.htm
+**/MDK-ARM/SignGlove/SignGlove.htm
+**/*.uvguix.*
+
+# Windows shortcuts and temporary files
+*.lnk
+Thumbs.db
+Desktop.ini
+*.bak
+*.tmp
